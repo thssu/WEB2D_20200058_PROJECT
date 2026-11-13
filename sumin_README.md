@@ -264,3 +264,23 @@ nk 단위로 컬링되어 Tris가 조금씩 변한다.
 
 [테마비교] ![alt text](<6주차) 5주차와 테마비교.png>)
 
+
+## 7주차 간단 문제
+
+[7주차 핵심 3줄 요약]
+
+노멀 맵은 색상이 아닌 '방향' 정보이므로 텍스처 설정 시 반드시 sRGB를 OFF해야 합니다.
+
+노멀 맵 생성 시 캐릭터는 '혼합', 타일은 '밝기' 방식을 쓰며, _NormalMap 이름으로 오타 없이 연결해야 합니다.
+
+방향성 조명(Spot Light 2D)을 추가하고 Normal Maps 옵션을 Accurate로 켜야 입체감이 나타납니다.
+
+[#측정1] ![7주차 실습 측정 1](<7주차 실습1.png>)
+
+[#측정2] ![7주차 실습 측정 2](<7주차 실습2.png>)
+
+[#측정3] ![7주차 실습 측정 3](<7주차 실습3.png>)
+
+[추가 캡처] ![좌우 측정 실습](measure1_lab_left_right.png) ![AI 적 슬라임 구현](method_ai_enemy_slime.png) ![노멀 맵 적용 전후](week7_normalmap_before_after.png)
+
+[조명 실습 영상] <video controls src="7주차실습 영상.mp4" title="2D 방향성 조명 실습"></video>
