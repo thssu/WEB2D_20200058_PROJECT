@@ -284,3 +284,26 @@ nk 단위로 컬링되어 Tris가 조금씩 변한다.
 [추가 캡처] ![좌우 측정 실습](measure1_lab_left_right.png) ![AI 적 슬라임 구현](method_ai_enemy_slime.png) ![노멀 맵 적용 전후](week7_normalmap_before_after.png)
 
 [조명 실습 영상] <video controls src="7주차실습 영상.mp4" title="2D 방향성 조명 실습"></video>
+
+
+## 8주차 간단 문제
+
+[8주차 핵심 3줄 요약]
+
+그림은 밝게 칠하고 환경광은 0.06으로 낮춰서 명암 폭을 8에서 128로 넓혔다.
+
+Shadow Caster 2D의 Casting Source를 CompositeCollider2D로 바꿔 그림자를 만들었다 (그늘 면적 6.6%).
+
+그림자 조명은 비싸서(SetPass +20) 랜턴과 횃불에만 켰다.
+
+[#측정1] ![alt text](8주차_측정1.png)
+
+[#측정3] ![alt text](8주차_측정3.png)
+
+[#측정4] ![alt text](8주차_측정4.png)
+
+[#측정6] ![alt text](8주차_측정6.png)
+
+[그림week8_before_after.png] ![alt text](week8_before_after.png)
+
+[8주차실습영상] ![alt text](8주차_영상.gif)
