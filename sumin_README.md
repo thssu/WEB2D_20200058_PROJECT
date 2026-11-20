@@ -307,3 +307,28 @@ Shadow Caster 2D의 Casting Source를 CompositeCollider2D로 바꿔 그림자를
 [그림week8_before_after.png] ![alt text](week8_before_after.png)
 
 [8주차실습영상] ![alt text](8주차_영상.gif)
+
+
+## 10주차 간단 문제
+
+[10주차 핵심 3줄 요약]
+
+SpriteRenderer.color는 곱하는 색이라 흰색을 곱해도 그림이 하얘지지 않아서(바뀐 픽셀 0.0%), Shader Graph로 Lerp(원래 색, 흰색, _FlashAmount) 셰이더를 만들었다.
+
+Sprite Lit 셰이더는 조명을 받아 어두운 곳에서는 플래시가 회색(96)이라, FlashColor를 HDR Intensity 2로 올려 어디서든 하얗게(255) 보이게 했다.
+
+맞은 적만 번쩍이도록 머티리얼 복사본(.material)에 숫자 하나만 넣고, OnDestroy에서 지우고 unscaledDeltaTime으로 돌렸다(바뀐 픽셀 96.4%, 비용은 공유 머티리얼과 같음).
+
+[#측정1] ![alt text](10주차_측정1.png)
+
+[#측정3] ![alt text](10주차_측정3.png)
+
+[#측정5] ![alt text](10주차_측정5.png)
+
+[#측정6] ![alt text](10주차_측정6.png)
+
+[#전후그림] ![alt text](10주차_전그림.png)  ![alt text](10주차_후그림.png)
+
+[ShaderGraph창] ![alt text](10주차_ShaderGraph.png)
+
+[Gif] ![alt text](10주차_영상.gif)
