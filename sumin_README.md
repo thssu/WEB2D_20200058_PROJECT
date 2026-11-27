@@ -332,3 +332,8 @@ Sprite Lit 셰이더는 조명을 받아 어두운 곳에서는 플래시가 회
 [ShaderGraph창] ![alt text](10주차_ShaderGraph.png)
 
 [Gif] ![alt text](10주차_영상.gif)
+
+## 11주차 간단 문제
+
+![alt text](week11_death_frames.png) ![alt text](week11_dissolve_steps.png) ![alt text](week11_edge_moves.png)
+![alt text](image-3.png)
